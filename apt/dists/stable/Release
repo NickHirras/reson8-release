@@ -1,28 +1,28 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 19 Sep 2026 16:26:12 +0000
+Date: Thu, 17 Dec 2026 05:09:22 +0000
 Description: Reson8 tuner packages
 Label: Reson8
 Origin: Reson8
 Suite: stable
 MD5Sum:
- 88f60f9e0a84563f6c842a9f0467d824             1553 Release
- 283ab89416e555cd15e945ae969ad807             2708 main/binary-amd64/Packages
- e9d812e479dcc5c909d68e1842938c16              960 main/binary-amd64/Packages.gz
+ a1c3d4ba76fad6ef8902a85a4ea49195             1925 Release
+ e75fa795ad561aaec64d60d96497f6b7             4062 main/binary-amd64/Packages
+ f83aae44fc9319b096c0f7045afc21c3             1087 main/binary-amd64/Packages.gz
  9b634b96f5e5d988151e5bed370bbd2e               81 main/binary-amd64/Release
 SHA1:
- 827b5c6c16ce60bcaaad3b0d8ceaa792885f371f             1553 Release
- 33291e4c399378fd81aad2028968e3ef3293d9f9             2708 main/binary-amd64/Packages
- 0034d51a0db4aba06bf02434bac3287148e2116b              960 main/binary-amd64/Packages.gz
+ 34b2f6ee2f33e72fc7e8cc665344d4df3e0c4b8f             1925 Release
+ c3c081b942c2a98b0b56bed68cafe7a381fa9812             4062 main/binary-amd64/Packages
+ 21cb618e248517cfcaeeeda80b525e5a5d14df8d             1087 main/binary-amd64/Packages.gz
  8bfb08bcef3648071521b0eab06b56970af1bb0d               81 main/binary-amd64/Release
 SHA256:
- d11d5cc17bf689293052d22d51ada91c1d05ad20170dd55f6cf5bf4e0d0cc61c             1553 Release
- a73a4cf1646e80fe50b4aeda7514e6dafcdfa059bb2e5bcfa21e1e33efb054b3             2708 main/binary-amd64/Packages
- a4ab6de4380f64f33d09beb31ce60d916a33723bf4b499c207cc3dae68070a6f              960 main/binary-amd64/Packages.gz
+ 29e0c4cef7c6d7c6747230e5637b41661e328007ad5512dfe5c249fc771d7846             1925 Release
+ 09e0e2c5d288950947a94b36d659aeec69dea981bc9c880ae9d7e6d4e0d2ddc8             4062 main/binary-amd64/Packages
+ 01872177f1eb147185ca08fa74463801eab907f9ffc20d6339a026cabcd28c52             1087 main/binary-amd64/Packages.gz
  dae5531350b7d2541b2a1d4d42fc4a46abe3cb6a1f2174f1820abb14aa261ddb               81 main/binary-amd64/Release
 SHA512:
- 014cab81286f9d5db720a88520755317ba25d8365b9737dd2d55994d67937d6656e10911cdc7073ef227513faa74038e3cd967855e61b79dfeddae0bde0b515e             1553 Release
- b57a9e1eda856f464602a2b02fbfaeafb2ef020ce356d55659b4315017f56d5a6de8f95e379faebe0764c1d0f4827e75907e765d134e21c88f06f6a5834671f1             2708 main/binary-amd64/Packages
- 1998188328c5d3026f5f0193713ad5fa66d2861add525fd00b12205919ec4a9a03a5f8ac2b9e76cd2827fc6b6d0adf2f516eb65010f3320cce86afdcd8f6dc5c              960 main/binary-amd64/Packages.gz
+ 0fe721bc08b721530242c2af9c48906bec16890975c07f2d36761c361324e54de8c1cd11d88dbb57b7bf497ba0fedee001f1edc5d5f3f5085f2fa8ca43540d29             1925 Release
+ 6f14ea5d4f1ad1acbbc29c776f19f791e324b776b947c200ab5f0b6da83609363cdb0cf11f7e608b411416131971be91c139b3a0ae602fcf3782feba37ef22fa             4062 main/binary-amd64/Packages
+ f4e45c8cbe820d46cb8f176981b1cdf75c9e4cd61b8fde6cd1bcf69a9c59fb770daff7f9189f2b9e14446e145047f56c14315af011a9ac17482e5a20350410e5             1087 main/binary-amd64/Packages.gz
  cd965a4e7a719acae487f9999ed76fbaf5c348da7c14d6b5ed5bcd3769c0a78ac147686c4ad38c0eef38332b1afc2862a7c928a18992a0a25dce4b8c98521517               81 main/binary-amd64/Release
